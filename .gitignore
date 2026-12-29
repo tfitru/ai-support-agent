@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and tokens
+.env
+.logfire/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Node (in case any node_modules is outside the Vite folder)
+node_modules/
+dist/
+
+*.iml
+
+#local files
+aichat.py
+pydantictoolchunk.py

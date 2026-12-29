@@ -1,0 +1,18 @@
+[project]
+name = "aichatpy"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "dataset>=2.0.0",
+    "fastapi[standard]>=0.168.5",
+    "fastmcp>=4.2.11",
+    "httpx>=0.28.1",
+    "logfire[fastapi]>=6.3.0",
+    "path>=17.1.1",
+    "pydantic>=2.13.5",
+    "pydantic-ai>=2.83.0",
+    "pydantic-ai-slim[logfire]>=2.84.0",
+    "pydantic-evals>=2.84.0",
+    "rank-bm25>=0.2.2",
+    "uvicorn[standard]>=0.58.0",
+]
